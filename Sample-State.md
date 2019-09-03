@@ -39,7 +39,11 @@
           id: 1,
           stocks: [1,2,3]
         }
-
+      },
+      transactions: {
+        1: {
+           
+        }
       }
     },
 
