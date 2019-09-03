@@ -47,6 +47,7 @@
 
   errors: {
     login: ["Incorrect username/password combination"],
+    search: ["Stock does not exist"]
   },
 
   session: { currentUserId: 25 }
