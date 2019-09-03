@@ -1,3 +1,3 @@
-Welcome to the aA-FSP wiki!
+## Welcome to the aA-FSP wiki!
 
-# Robinhood Clone Design Documents
+### Robinhood Clone Design Documents
