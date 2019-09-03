@@ -5,7 +5,7 @@
         1: {
           id: 1,
           ticker: "TSLA",
-          price: 100,
+          price: 100         
         },
         2: {
           id: 2,
@@ -23,13 +23,15 @@
           id: 11,
           username: "Ray Dalio",
           portfolio: [1, 3],
-          watchlist: [1]              
+          watchlist: [1],
+          accountbalance: 100000   
         },
         25: {
           id: 25,
           username: "Warren Buffett",
           portfolio: [2],
-          watchlist: [1] 
+          watchlist: [1],
+          accountbalance: 100000
         },
       },
       watchlists: {
