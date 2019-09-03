@@ -1,0 +1,43 @@
+```js
+{
+  entities: {
+    stocks: {
+      1: {
+        id: 1,
+        ticker: "TSLA",
+        price: 100,
+      },
+      2: {
+        id: 2,
+        ticker: "AMZN",
+        price: 100,
+      },
+      3: {
+        id: 3,
+        ticker: "MSFT",
+        price: 100,
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "Ray Dalio",
+        portfolio: [1, 3],
+        watchlist: [2]               
+      },
+      25: {
+        id: 25,
+        username: "Warren Buffett",
+        portfolio: [2],
+        watchlist: [1, 3] 
+      }
+    },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+  },
+  session: { currentUserId: 25 }
+}
+```
