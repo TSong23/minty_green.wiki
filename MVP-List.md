@@ -1,8 +1,7 @@
-### Dashboard + Portfolio
-* Keep track of account value history
-### Asset/Stock Detail
-* Portfolio make up
-### Watchlist
-* Maybe add feature of showing potential earnings/losses
-### Asset/Stock Search
-* have a search tool
+## New account creation, login, and guest/demo login
+## A production README (NB: check out the sample production README)
+## Hosting on Heroku
+## Dashboard + Portfolio
+## Asset/Stock Detail
+## Watchlist
+## Asset/Stock Search
