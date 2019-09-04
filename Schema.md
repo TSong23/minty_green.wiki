@@ -25,12 +25,29 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`
-  
-## `watchlist`
+
+
+## `Portfolios`
+| column name | data type | details |
+|:--|:--:|:---|
+|`id`|`integer`|not null, primary key |
+|`user_id`|integer|not null, indexed, foriegn key|
+|`stock_id`|integer|not null, indexed, foriegn key|
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ serves as joins table via has_many through
+
+
+
+
+
+## `Transactions`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
+| `stock_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
