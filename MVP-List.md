@@ -14,5 +14,6 @@
 ## 6. Watchlist
 * Lists the stocks in the watchlist
 * clicking on the stock in watch list takes you to stock site
+* CRUD feature
 ## 7. Asset/Stock Search
 * Search bar that allows ticker search and company name search
