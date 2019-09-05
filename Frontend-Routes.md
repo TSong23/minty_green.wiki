@@ -24,6 +24,6 @@ Following routes will be defined in App
   * tentative
 
 *  /stock/stockId
-  * Historical Price chart
-  * buy shares
+  *  Historical Price chart
+  *  buy shares
  
