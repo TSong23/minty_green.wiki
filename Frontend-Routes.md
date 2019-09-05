@@ -6,4 +6,16 @@ Our components are organized as follows:
     * Main component
     * footer(links to github, linkedin, etc)
 
+Following routes will be defined in App
+* /
+  * Splash
+* /login
+  * SessionForm
+* /signup
+  * SessionForm
+* /home
+  * Portfolio chart
+  * Watchlist
+
+
  
