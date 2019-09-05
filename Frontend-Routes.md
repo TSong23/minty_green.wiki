@@ -13,9 +13,17 @@ Following routes will be defined in App
   * SessionForm
 * /signup
   * SessionForm
+
 * /home
   * Portfolio chart
   * Watchlist
+  * add money
 
+* /users/:userId
+  * user watchlist
+  * tentative
 
+*  /stock/stockId
+  * Historical Price chart
+  * buy shares
  
