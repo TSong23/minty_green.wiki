@@ -46,8 +46,8 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `stock_id`         | integer   | not null, indexed, foreign key|
-| `num_shares`   | integer    | not null, indexed, foreign key|
-| `type`         |  string  | not null, indexed, foreign key|
+| `num_shares`   | integer    | not null|
+| `type`         |  string  | not null|
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
