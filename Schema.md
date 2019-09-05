@@ -17,17 +17,17 @@
   
 ## `stocks`
 | column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `ticker`             | string    | not null                       |
-| `user_id`            | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
+|:---------------------|:---------:|:--------------------------|
+| `id`                 | integer   | not null, primary key       |
+| `ticker`             | string    | not null |
+| `price`             | float    | not null |
+| `created_at`         | datetime  | not null                   |
+| `updated_at`         | datetime  | not null                   |
 
 + `user_id` references `users`
 
 
-## `Portfolios`
+## `watchlists`
 | column name | data type | details |
 |:--|:--:|:---|
 |`id`|`integer`|not null, primary key |
@@ -40,14 +40,14 @@
 
 
 
-
-
 ## `Transactions`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `stock_id`         | integer   | not null, indexed, foreign key |
+| `stock_id`         | integer   | not null, indexed, foreign key|
+| `num_shares`   | integer    | not null, indexed, foreign key|
+| `type`         |  string  | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
