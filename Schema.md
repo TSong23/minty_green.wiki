@@ -19,7 +19,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:--------------------------|
 | `id`                 | integer   | not null, primary key       |
-| `ticker`             | string    | not null |
+| `ticker`             | string    | not null, indexed, unique |
 | `price`             | float    | not null |
 | `created_at`         | datetime  | not null                   |
 | `updated_at`         | datetime  | not null                   |
