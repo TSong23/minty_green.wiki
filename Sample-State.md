@@ -36,8 +36,7 @@
       },
       watchlists: {
         1: {
-          id: 1,
-          stocks: [1,2,3]
+          user_id: 1,
         }
       },
       transactions: {
