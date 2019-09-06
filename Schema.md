@@ -65,6 +65,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 + index on `[:user_id], unique: true`
++ has_many `watchlist_items`
 
 
 ## `watchlist_items`
@@ -79,3 +80,4 @@
 + serves as joins table via has_many through
 + index on `[:watchlist_id], unique: true`
 + index on `[:stock_id], unique: true`
++ belongs_to `watchlist`
