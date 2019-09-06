@@ -2,7 +2,9 @@
 Our components are organized as follows:
 * Root
   * App
-    * NavBar
+    * NavBar: 
+      * Home button, search for stock, signout
+      * Signup, signin button
     * Main component
     * footer(links to github, linkedin, etc)
 
@@ -23,7 +25,7 @@ Following routes will be defined in App
   * user watchlist
   * tentative
 
-*  /stock/stockId
-  *  Historical Price chart
-  *  buy shares
+* /stock/stockId
+  * Historical Price chart
+  * buy shares
  
