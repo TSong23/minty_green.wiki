@@ -10,22 +10,22 @@ Our components are organized as follows:
 
 Following routes will be defined in App
 * /
-  * Splash
+ * Splash
 * /login
-  * SessionForm
+ * SessionForm
 * /signup
-  * SessionForm
+ * SessionForm
 
 * /home
-  * Portfolio chart
-  * Watchlist
-  * add money
+ * Portfolio chart
+ * Watchlist
+ * add money
 
 * /users/:userId
-  * user watchlist
-  * tentative
+ * user watchlist
+ * tentative
 
 * /stock/stockId
-  * Historical Price chart
-  * buy shares
+ * Historical Price chart
+ * buy shares
  
