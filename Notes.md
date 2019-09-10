@@ -8,3 +8,9 @@ If user is allowed to create multiple watch lists, watchList will become its own
 This join table between user and stock should have number of shares as an attribute. 
 
 
+https://css-tricks.com/methods-organize-css/
+https://medium.com/peergrade-io/structuring-css-in-large-projects-37f1695f5ec8
+https://sass-lang.com/guide
+https://css-tricks.com/using-sass-control-scope-bem-naming/
+https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
+
