@@ -34,12 +34,12 @@
         accountbalance: 100000
       },
     },
-    watchlists: {
+    watchLists: {
       1: {
         user_id: 1
       }
     },
-    watchlist_items: {
+    watchListItems: {
       1: {
         watchlist_id: 1,
         stock_id: 1
@@ -54,19 +54,24 @@
         type: sell
       }
     },
-    watchlist_items: {
-      1: {
-        watchlist_id: 1,
-        stock_id: 1
-      }
-    },
     deposits: {
       1: {
         user_id: 1,
         value: 50,000
       }
     },
-  },
+    dailyPortfolioValue:{
+      1: {
+         user_id: 1,
+         date: 20190910
+         value: 50000
+      },
+      2: {
+         user_id: 1,
+         date: 20190911
+         value: 50000
+      },
+    },
 
   ui: {
     loading: true/false
