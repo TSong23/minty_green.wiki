@@ -33,6 +33,9 @@
 * `PATCH /api/watchlists/id` - edit watchlist (create delete watchlist items)
 * `DELETE /api/watchlists/id` - delete watchlist
 
+### `watchlist_items`
+* `POST /api/stocks/:stock_id/watchlist` - add to a watchlist
+* `DELETE /api/watchlists/watchlist_items/stock_id` - delete from a watchlist
 
 
 
