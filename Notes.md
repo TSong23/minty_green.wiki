@@ -1,3 +1,7 @@
+## sept.11 2019
+* once finished with frontend styling, proceed with backend for stock, watchlist, watchlist_items
+
+## previous stuff
 User and stock should have many to many relationship. 
 
 Create joins table between users and stocks for portfolio and watch list. 
