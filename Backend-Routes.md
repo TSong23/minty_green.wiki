@@ -34,8 +34,8 @@
 * `DELETE /api/watchlists/id` - delete watchlist
 
 ### `watchlist_items`
-* `POST /api/stocks/:stock_id/watchlist` - add to a watchlist
-* `DELETE /api/watchlists/watchlist_items/stock_id` - delete from a watchlist
+* `POST /api/watchlist_item` - send back an obj {stock_id: , watchlist_id: }
+* `DELETE /api/watchlist_item:id` - delete an entry from watchlist_item joins table
 
 
 
