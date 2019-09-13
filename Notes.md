@@ -1,4 +1,7 @@
-## sept.11 2019
+### sept.12 2019
+* 10:50am - got data back from iex. work on detailing my reducers so that i only extract data i need to render
+
+### sept.11 2019
 * once finished with frontend styling, proceed with backend for stock, watchlist, watchlist_items
 
 ## previous stuff
