@@ -1,3 +1,6 @@
+### when reformatting the code, give watchlist a label!
+
+
 ### sept.12 2019
 * 10:50am - got data back from iex. work on detailing my reducers so that i only extract data i need to render
 
