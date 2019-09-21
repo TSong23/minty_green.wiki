@@ -1,5 +1,6 @@
 ### This app clones Robinhood, which simplifies investing experience by making stock purchases easily done from phone and does not charge commission. However, I will incorporate a social media aspect and allow users to follow each others watch lists. 
 
+
 ## 1. New account creation, login, and guest/demo login
 * Upon navigating to site, display splash page
 * Have Login and SignUp buttons 
