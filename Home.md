@@ -1,5 +1,5 @@
 ## Welcome to the aA-FSP wiki!
-https://mintgreen.herokuapp.com/#/
+https://mintygreen.herokuapp.com
 
 ### Robinhood Clone Design Documents
 
